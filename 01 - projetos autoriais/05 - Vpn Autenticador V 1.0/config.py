@@ -5,19 +5,19 @@
 
 VPN_CONFIG = {
     # Endereço público ou domínio da MikroTik
-    "server": "infomaniasistemas.ddns.net",
+    "server": "DDNS OU IP PUBLICO DA CONEXÃO",
 
     # Nome da conexão VPN no Windows
-    "name": "VPN-INFOMANIA",
+    "name": "NOME DA CONEXÃO",
 
     # Usuário cadastrado no PPP Secret da MikroTik
-    "username": "info",
+    "username": "INSIRA O USUARIO DA VPN",
 
     # Senha do usuário VPN
-    "password": "Info2018mani@",
+    "password": "INSIRA A SENHA DA VPN",
 
     # Chave pré-compartilhada do IPsec
-    "pre_shared_key": "Info2018mani@",
+    "pre_shared_key": "CHAVE IPSEC DA CONEXÃO",
 
     # Tipo de VPN
     "type": "L2TP",
